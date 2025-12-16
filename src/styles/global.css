@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+@theme {
+
+    /* CORES */
+    --color-background: #000000;
+    --color-foreground: #ffffff;
+
+    --color-primary: #ff6a00;
+    --color-primary-hover: #e85f00;
+
+    --color-muted: #9ca3af;
+
+    /* FONTES */
+    --font-sans: "Inter", system-ui, sans-serif;
+    --font-heading: "Poppins", system-ui, sans-serif;
+}
+
+@layer base {
+    body {
+        background-color: var(--color-background);
+        color: var(--color-foreground);
+        font-family: var(--font-sans);
+    }
+}
