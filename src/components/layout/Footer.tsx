@@ -5,6 +5,9 @@ export const Footer = () => {
         <span className="text-muted text-sm">
           © {new Date().getFullYear()} Academia. Todos os direitos reservados.
         </span>
+        <span className="text-muted text-sm">
+          Página modelo para demonstração.
+        </span>
 
         <div className="flex gap-6 text-sm">
           <a href="#" className="hover:text-primary transition-colors">
